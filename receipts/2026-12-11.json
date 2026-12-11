@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T00:21:00.508271+00:00",
+  "head_hash": "17f605ba6fef4fdfecac3d17744fb2ffa46fdcbea3301b788911f23ccf1909f5",
+  "head_id": 14413,
+  "max_issued_at": "2026-12-10T20:42:22.230131+00:00",
+  "n_forecasts": 14385,
+  "prev_receipt": "2026-12-10.json",
+  "prev_receipt_sha256": "b20bc7938a734d49b7e5a000c43dc3799915471cf2c1326408ac636493ea5932",
+  "schema": "anteproof-receipt/1"
+}
